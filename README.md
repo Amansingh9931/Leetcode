@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Amansingh9931/Leetcode/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/Amansingh9931/Leetcode/tree/master/0495-teemo-attacking) |
+| [0643-maximum-average-subarray-i](https://github.com/Amansingh9931/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [3842-toggle-light-bulbs](https://github.com/Amansingh9931/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Amansingh9931/Leetcode/tree/master/0206-reverse-linked-list) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Amansingh9931/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
