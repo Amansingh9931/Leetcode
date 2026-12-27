@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Amansingh9931/Leetcode/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/Amansingh9931/Leetcode/tree/master/0495-teemo-attacking) |
 | [3842-toggle-light-bulbs](https://github.com/Amansingh9931/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0649-dota2-senate](https://github.com/Amansingh9931/Leetcode/tree/master/0649-dota2-senate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -69,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Amansingh9931/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
