@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Amansingh9931/Leetcode/tree/master/0125-valid-palindrome) |
 | [0649-dota2-senate](https://github.com/Amansingh9931/Leetcode/tree/master/0649-dota2-senate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -75,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Amansingh9931/Leetcode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
