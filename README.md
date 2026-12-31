@@ -84,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Amansingh9931/Leetcode/tree/master/0125-valid-palindrome) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Amansingh9931/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
