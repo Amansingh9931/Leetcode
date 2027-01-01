@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Amansingh9931/Leetcode/tree/master/0054-spiral-matrix) |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
 | [0495-teemo-attacking](https://github.com/Amansingh9931/Leetcode/tree/master/0495-teemo-attacking) |
 | [0643-maximum-average-subarray-i](https://github.com/Amansingh9931/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Amansingh9931/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -44,11 +46,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Amansingh9931/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
@@ -96,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Amansingh9931/Leetcode/tree/master/0278-first-bad-version) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
