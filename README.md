@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Amansingh9931/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Amansingh9931/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Amansingh9931/Leetcode/tree/master/0125-valid-palindrome) |
 | [0649-dota2-senate](https://github.com/Amansingh9931/Leetcode/tree/master/0649-dota2-senate) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Amansingh9931/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
