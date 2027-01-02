@@ -9,8 +9,12 @@ class Solution {
 
         int target=edges.length;
 
-        for(Map.Entry<Integer,Integer> entry:m.entrySet()){
-            if(entry.getValue()==target)return entry.getKey();
+        // for(Map.Entry<Integer,Integer> entry:m.entrySet()){
+        //     if(entry.getValue()==target)return entry.getKey();
+        // }
+
+        for(int i:m.keySet()){
+            if(m.get(i)==target)return i;
         }
 
         return -1;
