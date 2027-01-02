@@ -1,5 +1,18 @@
 class Solution {
-    public int findCenter(int[][] A) {
-        return A[0][0] == A[1][0] || A[0][0] == A[1][1] ? A[0][0] : A[0][1];
+    public int findCenter(int[][] edges) {
+        Map<Integer,Integer> m=new HashMap<>();
+        for(int[] i:edges){
+            int u=i[0],v=i[1];
+            m.put(u,m.getOrDefault(u,0)+1);
+            m.put(v,m.getOrDefault(v,0)+1);
+        }
+
+        int target=edges.length;
+
+        for(Map.Entry<Integer,Integer> entry:m.entrySet()){
+            if(entry.getValue()==target)return entry.getKey();
+        }
+
+        return -1;
     }
 }
