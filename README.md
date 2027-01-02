@@ -38,12 +38,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/Amansingh9931/Leetcode/tree/master/0649-dota2-senate) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Amansingh9931/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Amansingh9931/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Amansingh9931/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Amansingh9931/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/Amansingh9931/Leetcode/tree/master/0649-dota2-senate) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Amansingh9931/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amansingh9931/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
@@ -110,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Amansingh9931/Leetcode/tree/master/0169-majority-element) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Amansingh9931/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->
